@@ -1,0 +1,1 @@
+empleado2.nombre[j];
